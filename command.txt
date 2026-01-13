@@ -1,0 +1,1 @@
+dotnet tool run dotnet-ef dbcontext scaffold "Host=host;Database=database;Username=user;Password=pw" Npgsql.EntityFrameworkCore.PostgreSQL
